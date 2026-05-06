@@ -1,0 +1,544 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Forbes & Summers — Honest Country Mechanics, Girgarre VIC</title>
+<meta name="description" content="Honest, fair-priced car repairs and servicing in Girgarre VIC. Wade and Mark at Forbes & Summers save Goulburn Valley locals thousands. Call (03) 5854 6317.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800&family=Source+Serif+4:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<style>
+  :root{
+    --primary:#1C2B22;
+    --secondary:#D9500E;
+    --accent:#E8C96A;
+    --neutral:#F4F1EB;
+    --ink:#1C2B22;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{font-family:'Source Serif 4',Georgia,serif;color:var(--ink);background:var(--neutral);line-height:1.65;overflow-x:hidden}
+  h1,h2,h3,h4,.display{font-family:'Barlow Condensed',sans-serif;font-weight:700;letter-spacing:0.02em;line-height:1.05;text-transform:uppercase}
+  a{color:inherit;text-decoration:none}
+  img{max-width:100%}
+
+  /* ===== NAV ===== */
+  .nav{position:sticky;top:0;z-index:100;background:var(--primary);color:var(--neutral);border-bottom:3px solid var(--secondary)}
+  .nav-inner{max-width:1280px;margin:0 auto;padding:14px 24px;display:flex;align-items:center;justify-content:space-between}
+  .brand{display:flex;align-items:center;gap:12px;font-family:'Barlow Condensed',sans-serif;font-weight:800;font-size:1.5rem;text-transform:uppercase;letter-spacing:0.05em}
+  .brand-mark{width:34px;height:28px;background:var(--secondary);clip-path:polygon(15% 0,100% 0,85% 100%,0 100%)}
+  .brand small{display:block;font-size:0.65rem;color:var(--accent);letter-spacing:0.2em;font-weight:500}
+  .nav-links{display:flex;gap:6px;align-items:center}
+  .nav-links a{padding:10px 14px;font-family:'Barlow Condensed',sans-serif;font-weight:600;font-size:0.95rem;text-transform:uppercase;letter-spacing:0.08em;transition:color .2s}
+  .nav-links a:hover{color:var(--accent)}
+  .nav-cta{background:var(--secondary);padding:12px 18px !important;color:#fff;clip-path:polygon(8% 0,100% 0,92% 100%,0 100%)}
+  .nav-cta:hover{background:var(--accent);color:var(--primary) !important}
+  .hamburger{display:none;background:none;border:0;color:var(--neutral);font-size:1.6rem;cursor:pointer;width:48px;height:48px}
+
+  /* ===== Parallelogram motif ===== */
+  .para{clip-path:polygon(6% 0,100% 0,94% 100%,0 100%)}
+  .para-r{clip-path:polygon(0 0,94% 0,100% 100%,6% 100%)}
+  .bench-divider{height:38px;width:100%;background:
+    repeating-linear-gradient(115deg,var(--primary) 0 28px,var(--accent) 28px 32px,var(--primary) 32px 60px,var(--secondary) 60px 64px);
+    clip-path:polygon(0 30%,100% 0,100% 70%,0 100%)}
+  .ramp-bullet{display:inline-block;width:22px;height:10px;background:var(--secondary);clip-path:polygon(20% 0,100% 0,80% 100%,0 100%);margin-right:10px;vertical-align:middle}
+
+  /* ===== HERO ===== */
+  .hero{position:relative;background:var(--neutral);overflow:hidden}
+  .hero-split{position:relative;min-height:78vh;display:grid;grid-template-columns:1.1fr 1fr}
+  .hero-left{background:var(--primary);color:var(--neutral);padding:90px 60px 120px;position:relative;clip-path:polygon(0 0,100% 0,86% 100%,0 100%)}
+  .hero-right{background:linear-gradient(135deg,var(--secondary) 0%,#b8410a 100%);position:relative;display:flex;align-items:center;justify-content:center;padding:60px}
+  .hero-tag{display:inline-block;font-family:'Barlow Condensed',sans-serif;font-weight:600;letter-spacing:0.25em;font-size:0.85rem;color:var(--accent);text-transform:uppercase;margin-bottom:24px;padding:8px 14px;border:1px solid var(--accent);clip-path:polygon(8% 0,100% 0,92% 100%,0 100%)}
+  .hero h1{font-size:clamp(2.4rem,6vw,5rem);color:var(--neutral);margin-bottom:24px;max-width:720px}
+  .hero h1 .hl{color:var(--accent);display:inline-block;position:relative}
+  .hero p.lede{font-size:clamp(1rem,1.4vw,1.2rem);max-width:560px;margin-bottom:36px;color:#d8d3c5}
+  .cta-row{display:flex;flex-wrap:wrap;gap:14px}
+  .btn{display:inline-flex;align-items:center;gap:10px;padding:16px 28px;font-family:'Barlow Condensed',sans-serif;font-weight:700;text-transform:uppercase;letter-spacing:0.1em;font-size:1rem;cursor:pointer;border:0;min-height:52px;transition:transform .2s,background .2s,color .2s}
+  .btn-primary{background:var(--secondary);color:#fff;clip-path:polygon(6% 0,100% 0,94% 100%,0 100%);padding-left:36px;padding-right:36px}
+  .btn-primary:hover{background:var(--accent);color:var(--primary)}
+  .btn-ghost{background:transparent;color:var(--neutral);border:2px solid var(--neutral);padding:14px 28px}
+  .btn-ghost:hover{background:var(--neutral);color:var(--primary)}
+  .btn-dark{background:var(--primary);color:var(--neutral);clip-path:polygon(6% 0,100% 0,94% 100%,0 100%);padding-left:36px;padding-right:36px}
+  .btn-dark:hover{background:var(--accent);color:var(--primary)}
+
+  /* Hero card on right */
+  .hero-card{background:var(--neutral);color:var(--primary);padding:36px;max-width:380px;width:100%;clip-path:polygon(8% 0,100% 0,92% 100%,0 100%);box-shadow:0 30px 60px rgba(0,0,0,0.25);position:relative;z-index:2}
+  .hero-card h3{font-size:1.6rem;margin-bottom:8px}
+  .hero-card .phone{font-family:'Barlow Condensed',sans-serif;font-weight:700;font-size:2.2rem;color:var(--secondary);display:block;margin:12px 0 6px}
+  .hero-card ul{list-style:none;margin-top:18px}
+  .hero-card li{padding:8px 0;border-bottom:1px dashed rgba(28,43,34,0.2);font-size:0.95rem}
+  .hero-card li:last-child{border:0}
+  .hero-card li i{color:var(--secondary);margin-right:10px}
+  .hero-deco{position:absolute;right:-30px;top:30px;width:140px;height:90px;background:var(--accent);clip-path:polygon(15% 0,100% 0,85% 100%,0 100%);opacity:0.7}
+  .hero-deco2{position:absolute;left:40px;bottom:40px;width:90px;height:60px;background:var(--primary);clip-path:polygon(20% 0,100% 0,80% 100%,0 100%);opacity:0.5}
+
+  /* ===== Section base ===== */
+  section{padding:90px 24px;position:relative}
+  .wrap{max-width:1280px;margin:0 auto}
+  .eyebrow{font-family:'Barlow Condensed',sans-serif;font-weight:600;letter-spacing:0.25em;text-transform:uppercase;color:var(--secondary);font-size:0.85rem;margin-bottom:14px;display:flex;align-items:center;gap:10px}
+  .eyebrow::before{content:"";width:30px;height:8px;background:var(--secondary);clip-path:polygon(20% 0,100% 0,80% 100%,0 100%)}
+  h2.section-title{font-size:clamp(2rem,4.5vw,3.6rem);margin-bottom:18px;color:var(--primary);max-width:880px}
+  .section-lede{max-width:760px;font-size:1.08rem;color:#3b4a40;margin-bottom:50px}
+
+  /* ===== ABOUT ===== */
+  .about{background:var(--neutral)}
+  .about-grid{display:grid;grid-template-columns:1.3fr 1fr;gap:50px;align-items:start}
+  .about-card{background:#fff;padding:50px;clip-path:polygon(0 0,96% 0,100% 100%,4% 100%);box-shadow:0 14px 40px rgba(28,43,34,0.08);position:relative}
+  .about-card::before{content:"";position:absolute;left:0;top:0;width:8px;height:100%;background:var(--secondary)}
+  .about-card p{font-size:1.05rem;margin-bottom:18px}
+  .about-stats{display:grid;gap:18px}
+  .stat{background:var(--primary);color:var(--neutral);padding:32px;clip-path:polygon(6% 0,100% 0,94% 100%,0 100%);position:relative}
+  .stat:nth-child(2){background:var(--secondary)}
+  .stat:nth-child(3){background:var(--accent);color:var(--primary)}
+  .stat .num{font-family:'Barlow Condensed',sans-serif;font-weight:800;font-size:3.2rem;line-height:1}
+  .stat .lbl{font-family:'Barlow Condensed',sans-serif;text-transform:uppercase;letter-spacing:0.15em;font-size:0.95rem;margin-top:4px}
+
+  /* ===== SELLING POINTS ===== */
+  .points{background:var(--primary);color:var(--neutral);position:relative}
+  .points h2.section-title{color:var(--neutral)}
+  .points .eyebrow{color:var(--accent)}
+  .points .eyebrow::before{background:var(--accent)}
+  .points .section-lede{color:#bdb6a4}
+  .points-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:24px}
+  .point-card{background:#243731;padding:38px;clip-path:polygon(0 0,96% 0,100% 100%,4% 100%);position:relative;border-left:4px solid var(--secondary);transition:transform .25s}
+  .point-card:hover{transform:translateY(-6px)}
+  .point-card:nth-child(even){clip-path:polygon(4% 0,100% 0,96% 100%,0 100%);border-left:0;border-right:4px solid var(--accent)}
+  .point-icon{width:60px;height:60px;background:var(--secondary);color:#fff;display:flex;align-items:center;justify-content:center;font-size:1.5rem;clip-path:polygon(15% 0,100% 0,85% 100%,0 100%);margin-bottom:18px}
+  .point-card:nth-child(even) .point-icon{background:var(--accent);color:var(--primary)}
+  .point-card h3{font-size:1.5rem;margin-bottom:10px;color:var(--neutral)}
+  .point-card p{color:#cfc8b6}
+
+  /* ===== TESTIMONIALS ===== */
+  .testimonials{background:var(--neutral)}
+  .test-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:28px}
+  .test-card{background:#fff;padding:38px;position:relative;box-shadow:0 14px 40px rgba(28,43,34,0.08);clip-path:polygon(0 0,100% 0,96% 100%,4% 100%)}
+  .test-card::before{content:"\201C";position:absolute;top:-20px;left:24px;font-family:'Barlow Condensed',sans-serif;font-size:7rem;color:var(--secondary);line-height:1}
+  .test-stars{color:var(--accent);margin-bottom:14px;font-size:1.1rem}
+  .test-card blockquote{font-style:italic;font-size:1rem;margin-bottom:20px;color:#2c3a31}
+  .test-author{font-family:'Barlow Condensed',sans-serif;font-weight:700;text-transform:uppercase;letter-spacing:0.1em;color:var(--primary);display:flex;align-items:center;gap:10px}
+  .test-author::before{content:"";width:24px;height:8px;background:var(--secondary);clip-path:polygon(20% 0,100% 0,80% 100%,0 100%)}
+
+  /* ===== SERVICES ===== */
+  .services{background:#fff;position:relative}
+  .services-grid{display:grid;grid-template-columns:repeat(6,1fr);gap:20px}
+  .svc-card{background:var(--neutral);padding:36px;position:relative;border-top:5px solid var(--secondary);transition:background .25s,color .25s}
+  .svc-card:nth-child(1){grid-column:span 3}
+  .svc-card:nth-child(2){grid-column:span 3}
+  .svc-card:nth-child(3){grid-column:span 2}
+  .svc-card:nth-child(4){grid-column:span 2}
+  .svc-card:nth-child(5){grid-column:span 2}
+  .svc-card:hover{background:var(--primary);color:var(--neutral)}
+  .svc-card:hover h3{color:var(--accent)}
+  .svc-num{font-family:'Barlow Condensed',sans-serif;font-weight:800;font-size:2.5rem;color:var(--secondary);position:absolute;top:18px;right:24px;opacity:0.4}
+  .svc-card h3{font-size:1.4rem;color:var(--primary);margin-bottom:12px;padding-right:50px}
+  .svc-card p{font-size:0.98rem;line-height:1.6}
+  .svc-tag{display:inline-block;margin-top:14px;font-family:'Barlow Condensed',sans-serif;text-transform:uppercase;letter-spacing:0.15em;font-size:0.75rem;color:var(--secondary)}
+  .svc-card:hover .svc-tag{color:var(--accent)}
+
+  /* ===== PROCESS ===== */
+  .process{background:linear-gradient(180deg,var(--neutral) 0%,#ebe6d7 100%)}
+  .process-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:0;position:relative}
+  .step{background:#fff;padding:40px 32px;position:relative;clip-path:polygon(0 0,90% 0,100% 100%,10% 100%);margin-right:-30px;z-index:1;transition:transform .25s}
+  .step:nth-child(1){background:#fff;z-index:4}
+  .step:nth-child(2){background:var(--accent);color:var(--primary);z-index:3}
+  .step:nth-child(3){background:var(--secondary);color:#fff;z-index:2}
+  .step:nth-child(4){background:var(--primary);color:var(--neutral);z-index:1;clip-path:polygon(0 0,100% 0,100% 100%,10% 100%)}
+  .step:hover{transform:translateY(-8px)}
+  .step-num{font-family:'Barlow Condensed',sans-serif;font-weight:800;font-size:4rem;line-height:1;margin-bottom:10px}
+  .step h3{font-size:1.4rem;margin-bottom:10px}
+  .step p{font-size:0.95rem}
+
+  /* ===== HOURS / LOCATION ===== */
+  .hours{background:var(--neutral)}
+  .hours-grid{display:grid;grid-template-columns:1fr 1.2fr;gap:30px;align-items:stretch}
+  .hours-card{background:var(--primary);color:var(--neutral);padding:50px;clip-path:polygon(0 0,96% 0,100% 100%,4% 100%);position:relative;display:flex;flex-direction:column;justify-content:center}
+  .hours-card h3{color:var(--accent);font-size:1.8rem;margin-bottom:20px}
+  .hours-card .row{padding:14px 0;border-bottom:1px dashed rgba(244,241,235,0.25);display:flex;align-items:flex-start;gap:14px}
+  .hours-card .row i{color:var(--secondary);width:24px;font-size:1.1rem;margin-top:4px}
+  .hours-card .row strong{font-family:'Barlow Condensed',sans-serif;text-transform:uppercase;letter-spacing:0.1em;display:block;font-size:0.85rem;color:var(--accent);margin-bottom:4px}
+  .map-wrap{aspect-ratio:4/3;clip-path:polygon(4% 0,100% 0,96% 100%,0 100%);overflow:hidden;background:#222}
+  .map-wrap iframe{width:100%;height:100%;border:0;display:block}
+
+  /* ===== FAQ ===== */
+  .faq{background:#fff}
+  .faq-list{max-width:920px;margin:0 auto}
+  .faq-item{background:var(--neutral);margin-bottom:14px;clip-path:polygon(0 0,99% 0,100% 100%,1% 100%);overflow:hidden;border-left:4px solid var(--secondary)}
+  .faq-q{width:100%;text-align:left;padding:22px 28px;background:none;border:0;cursor:pointer;font-family:'Barlow Condensed',sans-serif;font-weight:700;text-transform:uppercase;letter-spacing:0.05em;font-size:1.15rem;color:var(--primary);display:flex;justify-content:space-between;align-items:center;gap:20px;min-height:64px}
+  .faq-q i{color:var(--secondary);transition:transform .3s}
+  .faq-item.open .faq-q i{transform:rotate(45deg)}
+  .faq-a{max-height:0;overflow:hidden;transition:max-height .35s ease;padding:0 28px}
+  .faq-item.open .faq-a{max-height:400px;padding:0 28px 22px}
+  .faq-a p{font-size:1rem;color:#3b4a40}
+
+  /* ===== CONTACT ===== */
+  .contact{background:var(--primary);color:var(--neutral);position:relative;overflow:hidden}
+  .contact::before{content:"";position:absolute;top:0;right:0;width:50%;height:100%;background:var(--secondary);clip-path:polygon(20% 0,100% 0,100% 100%,0 100%);opacity:0.15}
+  .contact .eyebrow{color:var(--accent)}
+  .contact .eyebrow::before{background:var(--accent)}
+  .contact h2.section-title{color:var(--neutral)}
+  .contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:40px;position:relative;z-index:2}
+  .contact-card{background:#243731;padding:44px;clip-path:polygon(0 0,96% 0,100% 100%,4% 100%)}
+  .contact-card h3{color:var(--accent);font-size:1.5rem;margin-bottom:20px}
+  .big-phone{display:block;font-family:'Barlow Condensed',sans-serif;font-weight:800;font-size:clamp(2rem,4vw,3.2rem);color:var(--neutral);margin:14px 0 24px;letter-spacing:0.02em}
+  .big-phone:hover{color:var(--accent)}
+  .contact-card .info{margin-bottom:20px;display:flex;gap:14px;align-items:flex-start}
+  .contact-card .info i{color:var(--secondary);font-size:1.2rem;margin-top:4px}
+  form input,form textarea{width:100%;padding:14px 16px;background:#1a2620;border:1px solid #3a4a40;color:var(--neutral);font-family:'Source Serif 4',serif;font-size:1rem;margin-bottom:14px}
+  form input:focus,form textarea:focus{outline:0;border-color:var(--accent)}
+  form textarea{min-height:120px;resize:vertical}
+
+  /* ===== FOOTER ===== */
+  footer{background:#0e1813;color:#9ea69e;padding:40px 24px;text-align:center;font-size:0.92rem;border-top:4px solid var(--secondary)}
+  footer .brand{justify-content:center;color:var(--neutral);margin-bottom:14px}
+  footer p{margin:6px 0}
+  footer a:hover{color:var(--accent)}
+
+  /* ===== RESPONSIVE ===== */
+  @media (max-width:980px){
+    .hero-split{grid-template-columns:1fr;min-height:auto}
+    .hero-left{clip-path:polygon(0 0,100% 0,100% 92%,0 100%);padding:70px 30px 100px}
+    .hero-right{padding:50px 30px 70px}
+    .about-grid,.hours-grid,.contact-grid{grid-template-columns:1fr}
+    .points-grid,.test-grid{grid-template-columns:1fr 1fr}
+    .services-grid{grid-template-columns:1fr 1fr}
+    .svc-card:nth-child(n){grid-column:span 1}
+    .process-grid{grid-template-columns:1fr 1fr;gap:10px}
+    .step{margin-right:0;clip-path:polygon(0 0,95% 0,100% 100%,5% 100%)}
+  }
+  @media (max-width:768px){
+    .nav-links{position:fixed;top:64px;right:0;left:0;background:var(--primary);flex-direction:column;align-items:stretch;padding:20px;gap:6px;border-bottom:3px solid var(--secondary);transform:translateY(-150%);transition:transform .3s ease;max-height:calc(100vh - 64px);overflow-y:auto}
+    .nav-links.open{transform:translateY(0)}
+    .nav-links a{padding:14px 18px;min-height:48px;display:flex;align-items:center}
+    .hamburger{display:block}
+    .hero-left{padding:50px 24px 80px}
+    .hero-right{padding:40px 24px 60px}
+    section{padding:70px 20px}
+    .about-card{padding:32px 24px}
+    .point-card,.test-card,.svc-card,.contact-card,.hours-card{padding:30px 24px}
+  }
+  @media (max-width:480px){
+    .points-grid,.test-grid,.services-grid,.process-grid{grid-template-columns:1fr}
+    .step{margin-right:0;clip-path:polygon(0 0,95% 0,100% 100%,5% 100%)}
+    .cta-row{flex-direction:column;align-items:stretch}
+    .btn{justify-content:center}
+    h2.section-title{font-size:2rem}
+  }
+</style>
+</head>
+<body>
+
+<nav class="nav">
+  <div class="nav-inner">
+    <a href="#top" class="brand">
+      <span class="brand-mark"></span>
+      <span>Forbes & Summers<small>Girgarre · Est. Workshop</small></span>
+    </a>
+    <button class="hamburger" id="hamburger" aria-label="Menu"><i class="fa-solid fa-bars"></i></button>
+    <div class="nav-links" id="navLinks">
+      <a href="#about">About</a>
+      <a href="#services">Services</a>
+      <a href="#process">Process</a>
+      <a href="#faq">FAQ</a>
+      <a href="#contact">Contact</a>
+      <a href="tel:0358546317" class="nav-cta"><i class="fa-solid fa-phone"></i> (03) 5854 6317</a>
+    </div>
+  </div>
+</nav>
+
+<!-- HERO -->
+<header class="hero" id="top">
+  <div class="hero-split">
+    <div class="hero-left">
+      <span class="hero-tag">Girgarre · Goulburn Valley · VIC</span>
+      <h1>Honest Country Mechanics Who'll Save You <span class="hl">Thousands</span>, Not Sell You Stories</h1>
+      <p class="lede">Wade and Mark have been keeping Goulburn Valley vehicles on the road from their Girgarre workshop with fair quotes, plain-English explanations, and zero upselling pressure.</p>
+      <div class="cta-row">
+        <a href="#contact" class="btn btn-primary"><i class="fa-solid fa-wrench"></i> Book Your Vehicle In</a>
+        <a href="tel:0358546317" class="btn btn-ghost"><i class="fa-solid fa-phone"></i> Get an Honest Quote</a>
+      </div>
+    </div>
+    <div class="hero-right">
+      <div class="hero-deco"></div>
+      <div class="hero-deco2"></div>
+      <div class="hero-card">
+        <span class="eyebrow" style="margin-bottom:8px"><span></span>Workshop Direct</span>
+        <h3>Speak to Wade or Mark</h3>
+        <a href="tel:0358546317" class="phone">(03) 5854 6317</a>
+        <ul>
+          <li><i class="fa-solid fa-location-dot"></i> 1 Winter Rd, Girgarre VIC</li>
+          <li><i class="fa-solid fa-handshake"></i> No middlemen, no upsell</li>
+          <li><i class="fa-solid fa-sack-dollar"></i> Quotes that save thousands</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</header>
+
+<div class="bench-divider"></div>
+
+<!-- ABOUT -->
+<section class="about" id="about">
+  <div class="wrap">
+    <div class="eyebrow"><span></span>About the Workshop</div>
+    <h2 class="section-title">Two Blokes, One Workshop, A Fair Go Every Time</h2>
+    <div class="about-grid">
+      <div class="about-card">
+        <p>Forbes & Summers is run by <strong>Wade and Mark</strong> — a pair of tradies who reckon the best way to run a workshop is to treat every customer like a neighbour, because around Girgarre, they usually are.</p>
+        <p>Locals tell us they've saved literally <strong>thousands compared to quotes from other mechanics</strong>, and that's because we only fix what actually needs fixing. Every job gets walked through with you before we touch a spanner, and again when it's done, so you know exactly what you've paid for.</p>
+        <p style="font-style:italic;color:var(--secondary);font-weight:600">No jargon, no surprises, no jobs done that didn't need doing.</p>
+      </div>
+      <div class="about-stats">
+        <div class="stat">
+          <div class="num">$1000s</div>
+          <div class="lbl">Saved by Locals</div>
+        </div>
+        <div class="stat">
+          <div class="num">5★</div>
+          <div class="lbl">Customer Rating</div>
+        </div>
+        <div class="stat">
+          <div class="num">100%</div>
+          <div class="lbl">Honest Quotes</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SELLING POINTS -->
+<section class="points">
+  <div class="wrap">
+    <div class="eyebrow"><span></span>Why Locals Choose Us</div>
+    <h2 class="section-title">The Country Workshop Difference</h2>
+    <p class="section-lede">No service-advisor middlemen, no commission-driven upsells. Just two qualified mechanics, a workshop full of honest work, and a phone that you call directly.</p>
+    <div class="points-grid">
+      <div class="point-card">
+        <div class="point-icon"><i class="fa-solid fa-sack-dollar"></i></div>
+        <h3>Quotes That Actually Save You Money</h3>
+        <p>Customers regularly tell us they've saved thousands compared to quotes from other workshops. We charge for what's needed — not a cent of upsell.</p>
+      </div>
+      <div class="point-card">
+        <div class="point-icon"><i class="fa-solid fa-handshake"></i></div>
+        <h3>You'll Know Wade and Mark by Name</h3>
+        <p>There's no service advisor middleman here — you talk directly to the bloke turning the spanner. It's the way country workshops should be.</p>
+      </div>
+      <div class="point-card">
+        <div class="point-icon"><i class="fa-solid fa-comments"></i></div>
+        <h3>Every Job Explained, Start to Finish</h3>
+        <p>Before we begin, we walk you through what needs doing and why. After we're finished, we walk you through what we did — no mystery, no jargon.</p>
+      </div>
+      <div class="point-card">
+        <div class="point-icon"><i class="fa-solid fa-tractor"></i></div>
+        <h3>Loyal to the Goulburn Valley</h3>
+        <p>We're locals serving locals from Girgarre to Kyabram, Tatura, Stanhope and beyond. Your repeat business has built this workshop, and we don't take it for granted.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="testimonials">
+  <div class="wrap">
+    <div class="eyebrow"><span></span>Word Around Town</div>
+    <h2 class="section-title">What the Locals Are Saying</h2>
+    <div class="test-grid">
+      <div class="test-card">
+        <div class="test-stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+        <blockquote>Amazing people who actually care — the service they gave me was sensational. Would highly recommend Wade and Mark. Woohoo, now I have an amazing mechanic!</blockquote>
+        <div class="test-author">Lynda Plemenuk</div>
+      </div>
+      <div class="test-card">
+        <div class="test-stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+        <blockquote>Our first time at this mechanics. I can say they were very helpful, honest and fair priced. Everything was explained to us! After a quote from another mechanic, we saved $1000's because they cared!</blockquote>
+        <div class="test-author">Guy Treeby</div>
+      </div>
+      <div class="test-card">
+        <div class="test-stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+        <blockquote>Great service and price — highly recommend to anyone.</blockquote>
+        <div class="test-author">Adrian Marinus</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="bench-divider"></div>
+
+<!-- SERVICES -->
+<section class="services" id="services">
+  <div class="wrap">
+    <div class="eyebrow"><span></span>What We Do</div>
+    <h2 class="section-title">Workshop Services, Done Properly</h2>
+    <p class="section-lede">From a quick logbook stamp to a full diagnostic deep-dive, every job is handled by Wade or Mark personally — never a learner, never a contractor.</p>
+    <div class="services-grid">
+      <div class="svc-card">
+        <span class="svc-num">01</span>
+        <h3>Logbook Servicing</h3>
+        <p>Keep your manufacturer's warranty intact with a full logbook service done to spec by Wade or Mark themselves. We use quality parts and stamp the book without the dealership price tag.</p>
+        <span class="svc-tag"><span class="ramp-bullet"></span>Warranty Safe</span>
+      </div>
+      <div class="svc-card">
+        <span class="svc-num">02</span>
+        <h3>Diagnostics & Repairs</h3>
+        <p>Strange noise, warning light, or rough running? We'll diagnose the actual problem, explain it in plain English, and only fix what's genuinely broken.</p>
+        <span class="svc-tag"><span class="ramp-bullet"></span>Plain English</span>
+      </div>
+      <div class="svc-card">
+        <span class="svc-num">03</span>
+        <h3>Brakes, Suspension & Steering</h3>
+        <p>Country roads chew through suspension and brake components faster than city driving ever will. We'll inspect, replace, and have you tracking straight again at a price that won't sting.</p>
+        <span class="svc-tag"><span class="ramp-bullet"></span>Country-Tough</span>
+      </div>
+      <div class="svc-card">
+        <span class="svc-num">04</span>
+        <h3>Pre-Purchase Inspections</h3>
+        <p>Thinking of buying a used ute, sedan, or 4WD? Bring it in first and we'll give it an honest once-over so you know exactly what you're getting yourself into.</p>
+        <span class="svc-tag"><span class="ramp-bullet"></span>Buy with Confidence</span>
+      </div>
+      <div class="svc-card">
+        <span class="svc-num">05</span>
+        <h3>Roadworthy Certificates</h3>
+        <p>Selling your vehicle or re-registering it in Victoria? We'll run through a thorough RWC inspection and let you know upfront what's needed to pass.</p>
+        <span class="svc-tag"><span class="ramp-bullet"></span>Victorian RWC</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PROCESS -->
+<section class="process" id="process">
+  <div class="wrap">
+    <div class="eyebrow"><span></span>How It Works</div>
+    <h2 class="section-title">From Phone Call to Driveway in Four Steps</h2>
+    <p class="section-lede">A simple, transparent process — the same one we'd use if it was our own mum's car on the hoist.</p>
+    <div class="process-grid">
+      <div class="step">
+        <div class="step-num">01</div>
+        <h3>Give Us a Bell</h3>
+        <p>Ring Wade or Mark on (03) 5854 6317, tell us what's going on, and we'll book you in at a time that suits.</p>
+      </div>
+      <div class="step">
+        <div class="step-num">02</div>
+        <h3>Drop It In at Winter Rd</h3>
+        <p>Bring the vehicle to our Girgarre workshop and we'll have a proper look before any work starts.</p>
+      </div>
+      <div class="step">
+        <div class="step-num">03</div>
+        <h3>Get an Honest Quote</h3>
+        <p>We'll explain exactly what we've found, what it'll cost, and what can wait — the call is always yours.</p>
+      </div>
+      <div class="step">
+        <div class="step-num">04</div>
+        <h3>Drive Away Better Off</h3>
+        <p>Once the work's done, we walk you through every repair so you know exactly what you've paid for.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- HOURS / LOCATION -->
+<section class="hours" id="location">
+  <div class="wrap">
+    <div class="eyebrow"><span></span>Find the Workshop</div>
+    <h2 class="section-title">Winter Rd, Girgarre — Just Off the Beaten Track</h2>
+    <div class="hours-grid">
+      <div class="hours-card">
+        <h3>Drop In or Call Ahead</h3>
+        <div class="row"><i class="fa-solid fa-location-dot"></i><div><strong>Workshop</strong>1 Winter Rd, Girgarre VIC 3624, Australia</div></div>
+        <div class="row"><i class="fa-solid fa-phone"></i><div><strong>Phone</strong><a href="tel:0358546317">(03) 5854 6317</a></div></div>
+        <div class="row"><i class="fa-solid fa-clock"></i><div><strong>Hours</strong>Phone ahead to confirm — Wade or Mark will sort you a time that works.</div></div>
+        <div class="row"><i class="fa-solid fa-map"></i><div><strong>Service Area</strong>Girgarre, Kyabram, Tatura, Stanhope, Rushworth & the wider Goulburn Valley.</div></div>
+        <a href="tel:0358546317" class="btn btn-primary" style="margin-top:24px;align-self:flex-start"><i class="fa-solid fa-phone"></i> Call the Workshop</a>
+      </div>
+      <div class="map-wrap">
+        <iframe src="https://www.google.com/maps?q=1+Winter+Rd+Girgarre+VIC+3624&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Forbes & Summers — Girgarre"></iframe>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="faq" id="faq">
+  <div class="wrap">
+    <div class="eyebrow"><span></span>Common Questions</div>
+    <h2 class="section-title">Things Folks Ask Before Booking In</h2>
+    <div class="faq-list">
+      <div class="faq-item">
+        <button class="faq-q">Do I need to book in or can I just drop in? <i class="fa-solid fa-plus"></i></button>
+        <div class="faq-a"><p>Booking ahead is best so we can give your vehicle the time it deserves. Give us a ring on (03) 5854 6317 and we'll sort a slot — though for emergencies, swing by and we'll do what we can.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q">Will servicing with you affect my new car warranty? <i class="fa-solid fa-plus"></i></button>
+        <div class="faq-a"><p>Not at all. Under Australian Consumer Law you're entitled to have logbook servicing done by any qualified mechanic, and we service to manufacturer specifications using quality parts so your warranty stays intact.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q">Can you do roadworthy certificates? <i class="fa-solid fa-plus"></i></button>
+        <div class="faq-a"><p>Yes, we carry out Victorian roadworthy inspections. We'll go through the vehicle properly and tell you upfront what's needed to pass — no surprises halfway through.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q">How far do customers travel to use you? <i class="fa-solid fa-plus"></i></button>
+        <div class="faq-a"><p>Plenty of our regulars come from Kyabram, Tatura, Stanhope, Rushworth and right across the Goulburn Valley. Word's spread because folks reckon the drive is worth it for an honest quote.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact" id="contact">
+  <div class="wrap">
+    <div class="eyebrow"><span></span>Get in Touch</div>
+    <h2 class="section-title">Book Your Vehicle In With Wade or Mark</h2>
+    <div class="contact-grid">
+      <div class="contact-card">
+        <h3>Straight to the Workshop</h3>
+        <p>Easiest way to book in or get a quote is to give us a bell. You'll talk straight to Wade or Mark — no call centre, no run-around.</p>
+        <a href="tel:0358546317" class="big-phone">(03) 5854 6317</a>
+        <div class="info"><i class="fa-solid fa-location-dot"></i><div><strong style="display:block;font-family:'Barlow Condensed',sans-serif;text-transform:uppercase;letter-spacing:0.1em;color:var(--accent);font-size:0.85rem;margin-bottom:4px">Workshop</strong>1 Winter Rd, Girgarre VIC 3624</div></div>
+        <div class="info"><i class="fa-solid fa-envelope"></i><div><strong style="display:block;font-family:'Barlow Condensed',sans-serif;text-transform:uppercase;letter-spacing:0.1em;color:var(--accent);font-size:0.85rem;margin-bottom:4px">Email</strong><a href="mailto:workshop@forbesandsummers.com.au" style="color:var(--neutral)">Send us a note</a></div></div>
+        <a href="mailto:workshop@forbesandsummers.com.au" class="btn btn-dark" style="margin-top:14px;background:var(--secondary)"><i class="fa-solid fa-envelope"></i> Email the Workshop</a>
+      </div>
+      <div class="contact-card">
+        <h3>Or Drop a Quick Message</h3>
+        <form action="mailto:workshop@forbesandsummers.com.au" method="post" enctype="text/plain">
+          <input type="text" name="name" placeholder="Your name" required>
+          <input type="tel" name="phone" placeholder="Your phone number" required>
+          <input type="text" name="vehicle" placeholder="Vehicle make / model / year">
+          <textarea name="message" placeholder="What's the job? Tell us what's going on..." required></textarea>
+          <button type="submit" class="btn btn-primary" style="width:100%;justify-content:center"><i class="fa-solid fa-paper-plane"></i> Send to the Workshop</button>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="brand"><span class="brand-mark"></span><span>Forbes & Summers</span></div>
+  <p>1 Winter Rd, Girgarre VIC 3624 · <a href="tel:0358546317">(03) 5854 6317</a></p>
+  <p>Honest country mechanics serving the Goulburn Valley.</p>
+  <p style="margin-top:14px;color:#6c7670">© 2026 Forbes & Summers. All rights reserved.</p>
+</footer>
+
+<script>
+  // Mobile nav
+  const ham = document.getElementById('hamburger');
+  const navLinks = document.getElementById('navLinks');
+  ham.addEventListener('click', () => {
+    navLinks.classList.toggle('open');
+    const icon = ham.querySelector('i');
+    icon.className = navLinks.classList.contains('open') ? 'fa-solid fa-xmark' : 'fa-solid fa-bars';
+  });
+  navLinks.querySelectorAll('a').forEach(a => a.addEventListener('click', () => {
+    navLinks.classList.remove('open');
+    ham.querySelector('i').className = 'fa-solid fa-bars';
+  }));
+
+  // FAQ accordion
+  document.querySelectorAll('.faq-q').forEach(btn => {
+    btn.addEventListener('click', () => {
+      btn.parentElement.classList.toggle('open');
+    });
+  });
+</script>
+</body>
+</html>
